@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Σύνδεση & Εγγραφή - Sneaker Store</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 id="form-title">Welcome Back</h2>
+    <form id="authForm">
+        <div class="input-group">
+            <label>Username</label>
+            <input type="text" id="username" placeholder="George99" required>
+        </div>
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+        <div class="input-group" id="confirm-pass-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirm_password" placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn-main" id="submit-btn">Σύνδεση</button>
+    </form>
+
+    <div class="toggle-text">
+        <p id="toggle-p">New here? <span onclick="toggleForm()">Create Account</span></p>
+    </div>
+</div>
+
+<script src="/Login.js"></script>
+</body>
+</html>
