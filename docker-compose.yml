@@ -1,15 +1,23 @@
 services:
   db:
-    image: postgres:16
-    container_name: postgres-db
+    image: postgres
+    container_name: postgres_db
     environment:
       POSTGRES_DB: logindb
       POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: "1234"
+      POSTGRES_PASSWORD: 1234
     ports:
-          - "5433:5432"
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - "5433:5432"
 
-volumes:
-  postgres_data:
+  app:
+    build: .
+    container_name: sneaker_app
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+    environment:
+
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/logindb
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: 1234
