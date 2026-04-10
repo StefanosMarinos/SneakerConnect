@@ -29,7 +29,7 @@ cd SpringBoot
 ```
 ### 2. Simply execute the following command in your terminal inside the project:
 
-docker-compose up --build
+docker-compose up --build (Docker Desktop is required to be open)
 
 This command will automatically download the JDK, build the application, and start the PostgreSQL database.
 
